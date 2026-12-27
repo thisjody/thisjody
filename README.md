@@ -35,6 +35,10 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
   pass a numerical checker? It plants a sized defect and turns it up until the checker says no. On the
   2026 GPU MODE linear-algebra checkers, the room grows with size: at 1024 x 1024 the Cholesky checker
   accepts noise at about one part in 530. · [the story](https://epistemic.sh/repos/tolerance-map/)
+- [**scorer-check**](https://github.com/thisjody/scorer-check) - does an eval's scorer give the right
+  score? It runs attempts through the task's own tools with a stand-in model: a reference attempt must
+  score high, and empty, "I don't know", wrong and tampering attempts must score low. Three bugs in real
+  evals, since fixed upstream, are red at each fix's parent and green at the fix.
 
 ### Measuring a trained model
 
