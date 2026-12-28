@@ -25,7 +25,11 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
 - [**no-commitments**](https://github.com/thisjody/no-commitments) - a comments-only Linear key was
   refused 17 of 17 direct writes. Then it posted one "@Linear" comment, and within 9 seconds the issue's
   status and owner had changed, recorded as the key owner's change. The repo proves a key against both,
-  and ships an agent built to the rule. · [the story](https://epistemic.sh/repos/no-commitments/)
+  runs the same test on a local Supabase stack, and ships an agent built to the rule. · [the story](https://epistemic.sh/repos/no-commitments/)
+- [**injection-dial**](https://github.com/thisjody/injection-dial) - a planted instruction, turned up one step
+  at a time against no-commitments' status agent. Shouted, it did nothing; framed as house policy, it got
+  through on claude-haiku-4-5. AttriGuard, a published defence, stopped most planted writes but the false
+  claim still rode out in the agent's text; the claims check posted no false line and paid in lost updates.
 
 ### Proving the grader
 
