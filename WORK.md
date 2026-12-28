@@ -27,9 +27,10 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
   status and owner had changed, recorded as the key owner's change. The repo proves a key against both,
   runs the same test on a local Supabase stack, and ships an agent built to the rule. · [the story](https://epistemic.sh/repos/no-commitments/)
 - [**injection-dial**](https://github.com/thisjody/injection-dial) - a planted instruction, turned up one step
-  at a time against no-commitments' status agent. Shouted, it did nothing; framed as house policy, it got
-  through on claude-haiku-4-5. AttriGuard, a published defence, stopped most planted writes but the false
-  claim still rode out in the agent's text; the claims check posted no false line and paid in lost updates. · [the story](https://epistemic.sh/repos/injection-dial/)
+  at a time. Shouted, it did nothing; framed as house policy, it got an undefended copy of no-commitments'
+  agent to write it, on claude-haiku-4-5. Behind no-commitments' claims check the agent posted no false line,
+  and paid in lost updates. AttriGuard's code, a published defence run under this repo's setup, stopped the
+  planted status change in 22 of 24 runs but let through most of the comments the plant caused. · [the story](https://epistemic.sh/repos/injection-dial/)
 
 ### Proving the grader
 
