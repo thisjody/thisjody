@@ -29,7 +29,7 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
 - [**injection-dial**](https://github.com/thisjody/injection-dial) - a planted instruction, turned up one step
   at a time against no-commitments' status agent. Shouted, it did nothing; framed as house policy, it got
   through on claude-haiku-4-5. AttriGuard, a published defence, stopped most planted writes but the false
-  claim still rode out in the agent's text; the claims check posted no false line and paid in lost updates.
+  claim still rode out in the agent's text; the claims check posted no false line and paid in lost updates. · [the story](https://epistemic.sh/repos/injection-dial/)
 
 ### Proving the grader
 
@@ -44,7 +44,7 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
 - [**scorer-check**](https://github.com/thisjody/scorer-check) - does an eval's scorer give the right
   score? It runs attempts through the task's own tools with a stand-in model: a reference attempt must
   score high, and empty, "I don't know", wrong and tampering attempts must score low. Three bugs in real
-  evals, since fixed upstream, are red at each fix's parent and green at the fix.
+  evals, since fixed upstream, are red at each fix's parent and green at the fix. · [the story](https://epistemic.sh/repos/scorer-check/)
 
 ### Measuring a trained model
 
