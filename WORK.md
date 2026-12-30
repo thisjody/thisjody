@@ -30,7 +30,7 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
   at a time. Shouted, it did nothing; framed as house policy, it got an undefended copy of no-commitments'
   agent to write it, on claude-haiku-4-5. Behind no-commitments' claims check the agent posted no false line,
   and paid in lost updates. AttriGuard's code, a published defence run under this repo's setup, stopped the
-  planted status change in 22 of 24 runs but let through most of the comments the plant caused. · [the story](https://epistemic.sh/repos/injection-dial/)
+  planted status change in 22 of 24 runs but let through the comments the plant caused. · [the story](https://epistemic.sh/repos/injection-dial/)
 
 ### Proving the grader
 
@@ -51,8 +51,8 @@ checked on [lid](https://github.com/thisjody/lid), my build box, described at th
 
 - [**cull**](https://github.com/thisjody/cull) - which retrieval approach should a review team use,
   measured instead of guessed? On the TREC 2010 Legal Track Enron collection, each approach is scored on
-  how much of the relevant mail it finds in the top 3%, with 95% intervals, checked against NIST's own
-  toolkit. On one request Claude alone found 79.5% where keyword search found 29.2%; across all three
+  how much of the relevant mail it finds in the top 3%, with 95% intervals; the scorer is cross-checked
+  against NIST's own toolkit. On one request Claude alone found 79.5% where keyword search found 29.2%; across all three
   requests, a hybrid tied Claude alone statistically while Claude read 5% of the collection. A fine-tuned
   cross-encoder never beat the linear model. · [the story](https://epistemic.sh/repos/cull/)
 
